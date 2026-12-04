@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.3.bin",
-  "sha256": "c5650585512aa37285aae88e1728d3f231fac8dbe4a751dce2f9a66bde50a1d5",
+  "version": "1.0.4",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.4.bin",
+  "sha256": "c8c4c6a31f4ecc2de88aa9ab6f7605cd8f235ade3de0c1ad86de2f1f8127e7b2",
   "now": true,
-  "notes": "WHALE fonts, navy panels, bigger text, Network wording, header colour follows background"
+  "notes": "Pour cards like the xBloom app: labelled fields, centered/spiral/circular pattern, agitate before/after, 1s pause steps"
 }
