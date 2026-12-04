@@ -1,7 +1,7 @@
 {
-  "version": "1.0.8",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.8.bin",
-  "sha256": "7270ac748ebb1436f223665be2266f4c7a6831d6235202866f6bf2c2b529ba47",
+  "version": "1.0.9",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.9.bin",
+  "sha256": "73a60cfe9b38f4a6f40df53996db5e86419768469e0f45b9b589a2b7ed96b5c3",
   "now": true,
-  "notes": "Certificate list in the format this core reads, so updates, reports and the board work over Wi-Fi; clear message when the update server can't be reached"
+  "notes": "Fast RAM left free for secure connections; failed reports retried each minute; diagnostics line in Settings > Updates; photo result shown"
 }
