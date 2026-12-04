@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.4.bin",
-  "sha256": "c8c4c6a31f4ecc2de88aa9ab6f7605cd8f235ade3de0c1ad86de2f1f8127e7b2",
+  "version": "1.0.5",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.5.bin",
+  "sha256": "a6f5811b2705339d3e0c025b2fb6d907e0cb12d875e7d9c671e5658b0dbaee2d",
   "now": true,
-  "notes": "Pour cards like the xBloom app: labelled fields, centered/spiral/circular pattern, agitate before/after, 1s pause steps"
+  "notes": "Faster touch, solid panels, phone page checks photos, screen refuses black photos"
 }
