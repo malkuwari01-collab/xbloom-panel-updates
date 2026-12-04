@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.5.bin",
-  "sha256": "a6f5811b2705339d3e0c025b2fb6d907e0cb12d875e7d9c671e5658b0dbaee2d",
+  "version": "1.0.6",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.6.bin",
+  "sha256": "c5c221f14f327be0aa339ffcaace634a41958314388957071ebe8af6e7732414",
   "now": true,
-  "notes": "Faster touch, solid panels, phone page checks photos, screen refuses black photos"
+  "notes": "Owner board: each screen takes its own update/restart/report command; plus 1.0.5 touch speed and photo checks"
 }
