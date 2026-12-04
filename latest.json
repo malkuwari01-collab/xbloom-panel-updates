@@ -1,7 +1,7 @@
 {
-  "version": "1.0.7",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.7.bin",
-  "sha256": "a2242b5304229f82f2a319b3173d5f101cdfa154eb004acf0b6830c7c3c3bd19",
+  "version": "1.0.8",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.8.bin",
+  "sha256": "7270ac748ebb1436f223665be2266f4c7a6831d6235202866f6bf2c2b529ba47",
   "now": true,
-  "notes": "WHS number from the owner's board shown in About; board commands fixed; faster touch and photo checks"
+  "notes": "Certificate list in the format this core reads, so updates, reports and the board work over Wi-Fi; clear message when the update server can't be reached"
 }
