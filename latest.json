@@ -1,7 +1,7 @@
 {
-  "version": "1.0.6",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.6.bin",
-  "sha256": "c5c221f14f327be0aa339ffcaace634a41958314388957071ebe8af6e7732414",
+  "version": "1.0.7",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.7.bin",
+  "sha256": "a2242b5304229f82f2a319b3173d5f101cdfa154eb004acf0b6830c7c3c3bd19",
   "now": true,
-  "notes": "Owner board: each screen takes its own update/restart/report command; plus 1.0.5 touch speed and photo checks"
+  "notes": "WHS number from the owner's board shown in About; board commands fixed; faster touch and photo checks"
 }
