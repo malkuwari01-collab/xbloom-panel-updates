@@ -1,6 +1,7 @@
 {
-  "version": "1.0.0",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.0.bin",
-  "sha256": "6d9d3a88f522604f6e1c27084266281ca4b4fd87924bed98b9c43b2dee54667f",
-  "notes": "First release"
+  "version": "1.0.1",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.1.bin",
+  "sha256": "4175ffeff731c04cf9caadae8581fb4a03fd1c37617c269059330fee8df588d9",
+  "now": true,
+  "notes": "Steadier picture while saving settings (120 MHz memory setup from Elecrow); status report and remote update"
 }
