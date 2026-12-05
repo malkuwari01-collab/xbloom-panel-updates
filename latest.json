@@ -1,7 +1,7 @@
 {
-  "version": "1.0.20",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.20.bin",
-  "sha256": "ccd067483e58d5585af911dea06379933a99dc5e5d31658fde4a9841cadce382",
+  "version": "1.0.21",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.21.bin",
+  "sha256": "cb9bc7078c284187364b2ef7a8c5e6cb7b89ddd1255fec108134ce213e969929",
   "now": true,
-  "notes": "Wi-Fi joins without the machine connected; scheduled brews; easier photos from the phone"
+  "notes": "Network page no longer mentions the machine; Wi-Fi failure says why; sample recipe follows the language"
 }
