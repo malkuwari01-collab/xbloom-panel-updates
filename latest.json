@@ -1,7 +1,7 @@
 {
-  "version": "1.0.23",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.23.bin",
-  "sha256": "33c6768617b526189468652c87be6ae3da3a7df40f87ab16210ff1558c1e89b0",
+  "version": "1.0.24",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.24.bin",
+  "sha256": "04ccc6a87264ba1d8c1106f729cee00def2602cc7a88964ad5fe7ac4443f8a9f",
   "now": true,
-  "notes": "Network list shows even when the saved Wi-Fi is not found"
+  "notes": "Brightness works, switch colour follows the background, delete photos, clearer photos"
 }
