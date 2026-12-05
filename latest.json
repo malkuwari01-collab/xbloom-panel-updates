@@ -1,7 +1,7 @@
 {
-  "version": "1.0.9",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.9.bin",
-  "sha256": "73a60cfe9b38f4a6f40df53996db5e86419768469e0f45b9b589a2b7ed96b5c3",
+  "version": "1.0.10",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.10.bin",
+  "sha256": "beea81aa26ff774e1ef52214d00148000e5c8b84249d392c6c8f51d37ccc2077",
   "now": true,
-  "notes": "Fast RAM left free for secure connections; failed reports retried each minute; diagnostics line in Settings > Updates; photo result shown"
+  "notes": "Secure connections take memory from PSRAM, so updates, reports and recipes reach the server; two crash fixes; network lines in the USB log"
 }
