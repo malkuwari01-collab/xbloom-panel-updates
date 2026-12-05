@@ -1,7 +1,7 @@
 {
-  "version": "1.0.30",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.30.bin",
-  "sha256": "db316147fe0ee0e236c8d5c586f47cdc39036934f58ba71723065be28cff971c",
+  "version": "1.0.31",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.31.bin",
+  "sha256": "e889586854c2260a7eab448c92ee6ae0327058578694b1d3676cc9b0b64b1606",
   "now": true,
-  "notes": "New recipe and edit no longer restart the screen"
+  "notes": "Faster touch, quicker photo picking"
 }
