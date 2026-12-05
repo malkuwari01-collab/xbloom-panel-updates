@@ -1,7 +1,7 @@
 {
-  "version": "1.0.24",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.24.bin",
-  "sha256": "04ccc6a87264ba1d8c1106f729cee00def2602cc7a88964ad5fe7ac4443f8a9f",
+  "version": "1.0.25",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.25.bin",
+  "sha256": "6ac31d06e846b5c82b693a63196abff5db9842c8444827defdb3e35c78682aac",
   "now": true,
-  "notes": "Brightness works, switch colour follows the background, delete photos, clearer photos"
+  "notes": "Brighter screen, clock page hidden when the time is automatic"
 }
