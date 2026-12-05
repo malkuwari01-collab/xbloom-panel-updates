@@ -1,7 +1,7 @@
 {
-  "version": "1.0.12",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.12.bin",
-  "sha256": "34605e1d4dad7de535471d6e6c8aa79519f6a6ab1edf17794ae1a595f3e7b89a",
+  "version": "1.0.13",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.13.bin",
+  "sha256": "e4245b162382b5c83c0aa3f3e19e4320f3ea98c91e93905bcf20643ace3fa6ec",
   "now": true,
-  "notes": "Secure connections take memory from PSRAM, so Wi-Fi updates, reports and recipes reach the server; two crash fixes"
+  "notes": "Flash and PSRAM at 80 MHz: no more crash on cold start; secure connections from PSRAM"
 }
