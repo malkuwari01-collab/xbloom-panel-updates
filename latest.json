@@ -1,7 +1,7 @@
 {
-  "version": "1.0.19",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.19.bin",
-  "sha256": "7464cc6a6c8984589ff9a16644d8939afd6320f9635ee3c53ba2e53c570ebc80",
+  "version": "1.0.20",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.20.bin",
+  "sha256": "ccd067483e58d5585af911dea06379933a99dc5e5d31658fde4a9841cadce382",
   "now": true,
-  "notes": "Scheduled brews, easier photos from the phone, no restart on New recipe"
+  "notes": "Wi-Fi joins without the machine connected; scheduled brews; easier photos from the phone"
 }
