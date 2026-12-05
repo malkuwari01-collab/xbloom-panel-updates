@@ -1,7 +1,7 @@
 {
-  "version": "1.0.10",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.10.bin",
-  "sha256": "beea81aa26ff774e1ef52214d00148000e5c8b84249d392c6c8f51d37ccc2077",
+  "version": "1.0.12",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.12.bin",
+  "sha256": "34605e1d4dad7de535471d6e6c8aa79519f6a6ab1edf17794ae1a595f3e7b89a",
   "now": true,
-  "notes": "Secure connections take memory from PSRAM, so updates, reports and recipes reach the server; two crash fixes; network lines in the USB log"
+  "notes": "Secure connections take memory from PSRAM, so Wi-Fi updates, reports and recipes reach the server; two crash fixes"
 }
