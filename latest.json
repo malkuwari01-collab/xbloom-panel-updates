@@ -1,7 +1,7 @@
 {
-  "version": "1.0.31",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.31.bin",
-  "sha256": "e889586854c2260a7eab448c92ee6ae0327058578694b1d3676cc9b0b64b1606",
+  "version": "1.0.32",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.32.bin",
+  "sha256": "dc3256245270988067ae7c9868c5b06fc7d51deac020ae3d5526a1996f53b71f",
   "now": true,
-  "notes": "Faster touch, quicker photo picking"
+  "notes": "Faster drawing and touch"
 }
