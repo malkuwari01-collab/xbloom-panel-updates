@@ -1,7 +1,7 @@
 {
-  "version": "1.0.16",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.16.bin",
-  "sha256": "9ffe98f0e3a3ddcca380c4b2ff07477c9437b0c1204b29aea241aa1179428aa6",
+  "version": "1.0.17",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.17.bin",
+  "sha256": "4cbd809d5bccd47109c9408bb9d649a829f6dbe89014d639dd76072d882d2daf",
   "now": true,
-  "notes": "Screen memory moved to PSRAM so the photo hotspot and connections have room; board shows when the screen was seen"
+  "notes": "Remote check of the photo hotspot from the owner's board"
 }
