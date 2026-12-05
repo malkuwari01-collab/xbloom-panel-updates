@@ -1,7 +1,7 @@
 {
-  "version": "1.0.21",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.21.bin",
-  "sha256": "cb9bc7078c284187364b2ef7a8c5e6cb7b89ddd1255fec108134ce213e969929",
+  "version": "1.0.22",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.22.bin",
+  "sha256": "9b142b609777af0afec3ce6621349dd133720f05d9d073f69f24aa197b8dfa8e",
   "now": true,
-  "notes": "Network page no longer mentions the machine; Wi-Fi failure says why; sample recipe follows the language"
+  "notes": "Wi-Fi details in the screen log"
 }
