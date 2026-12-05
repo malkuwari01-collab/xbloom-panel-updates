@@ -1,7 +1,7 @@
 {
-  "version": "1.0.29",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.29.bin",
-  "sha256": "3827bf78297410d48f759c187396fe95de4abc11f05048f6586096f6a40f22d8",
+  "version": "1.0.30",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.30.bin",
+  "sha256": "db316147fe0ee0e236c8d5c586f47cdc39036934f58ba71723065be28cff971c",
   "now": true,
-  "notes": "Smooth lock screen and colour backgrounds, no stripes"
+  "notes": "New recipe and edit no longer restart the screen"
 }
