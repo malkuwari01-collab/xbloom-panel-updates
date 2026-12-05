@@ -1,7 +1,7 @@
 {
-  "version": "1.0.13",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.13.bin",
-  "sha256": "e4245b162382b5c83c0aa3f3e19e4320f3ea98c91e93905bcf20643ace3fa6ec",
+  "version": "1.0.14",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.14.bin",
+  "sha256": "bca392979dd4e9bd332ed43709fcedd2e091e42a977f7c4d09e4e31bf8ef5d6a",
   "now": true,
-  "notes": "Flash and PSRAM at 80 MHz: no more crash on cold start; secure connections from PSRAM"
+  "notes": "Flash and PSRAM at 80 MHz with code kept in PSRAM: no cold-start crash and a steady picture while saving"
 }
