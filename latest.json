@@ -1,7 +1,7 @@
 {
-  "version": "1.0.17",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.17.bin",
-  "sha256": "4cbd809d5bccd47109c9408bb9d649a829f6dbe89014d639dd76072d882d2daf",
+  "version": "1.0.18",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.18.bin",
+  "sha256": "1766e815ce231e610e67ea3797af50e1628ed6972fb595bf0722167ea3f210eb",
   "now": true,
-  "notes": "Remote check of the photo hotspot from the owner's board"
+  "notes": "Screen memory back where 1.0.15 had it: steady picture"
 }
