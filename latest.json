@@ -1,7 +1,7 @@
 {
-  "version": "1.0.33",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.33.bin",
-  "sha256": "3f961e4742bda62903475c9a2c853b30659d977766e88f3ce5c85ec88742151b",
+  "version": "1.0.34",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.34.bin",
+  "sha256": "4a72204599b804fcff0cc814f2380f56c370e5687f57541bb55a158881553120",
   "now": true,
-  "notes": "Fast + and - in the recipe editor"
+  "notes": "Full day names, cleaner lock screen"
 }
