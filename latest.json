@@ -1,7 +1,7 @@
 {
-  "version": "1.0.26",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.26.bin",
-  "sha256": "fe0bcc942c867a6f4602b09103c21a27af6cb227e4e2c499d19f9dd49861cf60",
+  "version": "1.0.27",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.27.bin",
+  "sha256": "696c73b88215c3cc97043fc249834a4f92a0a1da22f4cffc8531968440bc3da6",
   "now": true,
-  "notes": "Brighter screen"
+  "notes": "Steady picture again, brighter screen"
 }
