@@ -1,7 +1,7 @@
 {
-  "version": "1.0.32",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.32.bin",
-  "sha256": "dc3256245270988067ae7c9868c5b06fc7d51deac020ae3d5526a1996f53b71f",
+  "version": "1.0.33",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.33.bin",
+  "sha256": "3f961e4742bda62903475c9a2c853b30659d977766e88f3ce5c85ec88742151b",
   "now": true,
-  "notes": "Faster drawing and touch"
+  "notes": "Fast + and - in the recipe editor"
 }
