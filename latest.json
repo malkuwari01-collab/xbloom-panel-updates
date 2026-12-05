@@ -1,7 +1,7 @@
 {
-  "version": "1.0.28",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.28.bin",
-  "sha256": "75a2f4e0286ae1442d5230f95a2c64b49c524e94141c9e88d78ab5b4d79398ea",
+  "version": "1.0.29",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.29.bin",
+  "sha256": "3827bf78297410d48f759c187396fe95de4abc11f05048f6586096f6a40f22d8",
   "now": true,
-  "notes": "Steady picture, brighter, clean lock-screen photo"
+  "notes": "Smooth lock screen and colour backgrounds, no stripes"
 }
