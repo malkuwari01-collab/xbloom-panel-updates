@@ -1,7 +1,7 @@
 {
-  "version": "1.0.15",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.15.bin",
-  "sha256": "8d6c90d7545a477eb07feb0f8388f71d667535b074aaae5a276f0d978a99a007",
+  "version": "1.0.16",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.16.bin",
+  "sha256": "9ffe98f0e3a3ddcca380c4b2ff07477c9437b0c1204b29aea241aa1179428aa6",
   "now": true,
-  "notes": "Back to 120 MHz PSRAM: 80 MHz could not feed the screen and the picture broke"
+  "notes": "Screen memory moved to PSRAM so the photo hotspot and connections have room; board shows when the screen was seen"
 }
