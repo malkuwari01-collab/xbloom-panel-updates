@@ -1,7 +1,7 @@
 {
-  "version": "1.0.25",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.25.bin",
-  "sha256": "6ac31d06e846b5c82b693a63196abff5db9842c8444827defdb3e35c78682aac",
+  "version": "1.0.26",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.26.bin",
+  "sha256": "fe0bcc942c867a6f4602b09103c21a27af6cb227e4e2c499d19f9dd49861cf60",
   "now": true,
-  "notes": "Brighter screen, clock page hidden when the time is automatic"
+  "notes": "Brighter screen"
 }
