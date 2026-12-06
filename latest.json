@@ -1,7 +1,7 @@
 {
-  "version": "1.0.46",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.46.bin",
-  "sha256": "90ea27aeb23b2fb21e1c1d07529e66a15e52bfe117b8b4d10ba98057f7acd6ee",
+  "version": "1.0.47",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.47.bin",
+  "sha256": "fa9d259cedc4c079b7ffbc3929b4fac327d1a1e40c398a9d783cf35a53e4a0c2",
   "now": false,
-  "notes": "الصفحة تبقى مكانها إذا اخترت شي، والوصفة اللي تمسحها ما ترجع، ورسم أسرع"
+  "notes": "زر «امسح وصفات»: اختر كم وصفة وامسحهم مرة وحدة"
 }
