@@ -1,7 +1,7 @@
 {
-  "version": "1.0.49",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.49.bin",
-  "sha256": "d91f93e99d7268d2df2e91006a64357400960f7468019d14a53f845ed9d7a521",
+  "version": "1.0.50",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.50.bin",
+  "sha256": "b5327cfb3057edb8d815a878afc3e45f4bea2b9f3c5ad324cea6f388ffff33f4",
   "now": false,
-  "notes": "صورة أثبت وقت التصفح والتحميل"
+  "notes": "زر القفل يستجيب على طول، وصفحة المواعيد أسرع، وصورة أثبت"
 }
