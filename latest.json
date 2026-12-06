@@ -1,7 +1,7 @@
 {
-  "version": "1.0.35",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.35.bin",
-  "sha256": "129ae341b138421a824d24a93c0b73e728ccfebaeb0df56cb93736d0a2a8defb",
+  "version": "1.0.36",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.36.bin",
+  "sha256": "3cf5f6327df8225eda7359ae0c30558a9f037e5a50ee04770e874aab010c7ca9",
   "now": true,
-  "notes": "Pours shown as a list; each pour opens its own page with big buttons; total turns red when over"
+  "notes": "Photos from the phone work on a phone hotspot; button to use the screen's own network when the page does not open"
 }
