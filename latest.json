@@ -1,7 +1,7 @@
 {
-  "version": "1.0.40",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.40.bin",
-  "sha256": "35002c4dc28ad3c037503b651f68595857917a8d827f350c6b38b53ee585dfb5",
+  "version": "1.0.41",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.41.bin",
+  "sha256": "df6c9fa737513295ffe220dc2c0dadb782bcc5e2b7af5f01a5b51df943296722",
   "now": false,
-  "notes": "Fixes signing in to the xBloom account"
+  "notes": "Wi-Fi stays awake and repairs itself when data stops; fixes signing in to the xBloom account"
 }
