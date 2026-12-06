@@ -1,7 +1,7 @@
 {
-  "version": "1.0.48",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.48.bin",
-  "sha256": "ee16cfe81dbd4bff0644faf3be3e43a77d214adc222d365ee39a0b9ffb2954a5",
+  "version": "1.0.49",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.49.bin",
+  "sha256": "d91f93e99d7268d2df2e91006a64357400960f7468019d14a53f845ed9d7a521",
   "now": false,
-  "notes": "الوصفة الجديدة من تطبيق xBloom تطلع بروحها أول القائمة"
+  "notes": "صورة أثبت وقت التصفح والتحميل"
 }
