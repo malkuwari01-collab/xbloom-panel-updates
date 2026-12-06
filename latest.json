@@ -1,7 +1,7 @@
 {
-  "version": "1.0.39",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.39.bin",
-  "sha256": "c9743bfa800cda9c1fd40fa0d45b8df6126e6308ed7619a6fdf3773e5fdab7d4",
+  "version": "1.0.40",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.40.bin",
+  "sha256": "35002c4dc28ad3c037503b651f68595857917a8d827f350c6b38b53ee585dfb5",
   "now": false,
-  "notes": "Link your xBloom account from the screen and get your recipes; 12-hour clock"
+  "notes": "Fixes signing in to the xBloom account"
 }
