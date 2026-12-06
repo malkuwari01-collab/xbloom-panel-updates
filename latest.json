@@ -1,7 +1,7 @@
 {
-  "version": "1.0.47",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.47.bin",
-  "sha256": "fa9d259cedc4c079b7ffbc3929b4fac327d1a1e40c398a9d783cf35a53e4a0c2",
+  "version": "1.0.48",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.48.bin",
+  "sha256": "ee16cfe81dbd4bff0644faf3be3e43a77d214adc222d365ee39a0b9ffb2954a5",
   "now": false,
-  "notes": "زر «امسح وصفات»: اختر كم وصفة وامسحهم مرة وحدة"
+  "notes": "الوصفة الجديدة من تطبيق xBloom تطلع بروحها أول القائمة"
 }
