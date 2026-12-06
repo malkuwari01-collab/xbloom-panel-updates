@@ -1,7 +1,7 @@
 {
-  "version": "1.0.37",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.37.bin",
-  "sha256": "275cfa4599e4fbc48fa24868ffca5ba47585975f8638f2d469db03de5808e58c",
+  "version": "1.0.38",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.38.bin",
+  "sha256": "9e87d0762efed53a1ee47d645c66625222765534bf9c726c74d9bfbcb778920f",
   "now": false,
-  "notes": "Keeps up to 8 Wi-Fi networks with their passwords and rejoins by itself; capital letters on the keyboard"
+  "notes": "More free memory for Wi-Fi and updates; update checks and downloads retry; clearer messages when one fails"
 }
