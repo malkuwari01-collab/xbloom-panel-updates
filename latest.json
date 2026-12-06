@@ -1,7 +1,7 @@
 {
-  "version": "1.0.34",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.34.bin",
-  "sha256": "4a72204599b804fcff0cc814f2380f56c370e5687f57541bb55a158881553120",
+  "version": "1.0.35",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.35.bin",
+  "sha256": "129ae341b138421a824d24a93c0b73e728ccfebaeb0df56cb93736d0a2a8defb",
   "now": true,
-  "notes": "Full day names, cleaner lock screen"
+  "notes": "Pours shown as a list; each pour opens its own page with big buttons; total turns red when over"
 }
