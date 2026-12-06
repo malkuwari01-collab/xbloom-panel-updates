@@ -1,7 +1,7 @@
 {
-  "version": "1.0.45",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.45.bin",
-  "sha256": "20bd4de4ddcf0b37f1d0e598f83c278ec2c8d1a0a9c12794f9d1e954a8984e24",
+  "version": "1.0.46",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.46.bin",
+  "sha256": "90ea27aeb23b2fb21e1c1d07529e66a15e52bfe117b8b4d10ba98057f7acd6ee",
   "now": false,
-  "notes": "قائمة الوصفات أسرع وترجع لنفس المكان، أزرار الوصفة ثابتة، شريط السطوع أسهل، وصورة أفتح"
+  "notes": "الصفحة تبقى مكانها إذا اخترت شي، والوصفة اللي تمسحها ما ترجع، ورسم أسرع"
 }
