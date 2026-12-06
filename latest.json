@@ -1,7 +1,7 @@
 {
-  "version": "1.0.44",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.44.bin",
-  "sha256": "d60e4f82891c0eefd1e13002f3ba2c733921a0805a5736acb48c8a9e43bbddf9",
+  "version": "1.0.45",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.45.bin",
+  "sha256": "20bd4de4ddcf0b37f1d0e598f83c278ec2c8d1a0a9c12794f9d1e954a8984e24",
   "now": false,
-  "notes": "Faster drawing and touch"
+  "notes": "قائمة الوصفات أسرع وترجع لنفس المكان، أزرار الوصفة ثابتة، شريط السطوع أسهل، وصورة أفتح"
 }
