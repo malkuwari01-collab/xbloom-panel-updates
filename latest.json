@@ -1,7 +1,7 @@
 {
-  "version": "1.0.42",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.42.bin",
-  "sha256": "1fcdf16690b9130a2f11d722adaa935c6ed252e143b92e9ebde9a995d580f68e",
+  "version": "1.0.43",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.43.bin",
+  "sha256": "92ae3572c5a489d815a968cdad9f4d33bdeee46381d7b63698c93877a04bf8d3",
   "now": false,
-  "notes": "Fixes the connection to the xBloom account server"
+  "notes": "Sturdier connection to the xBloom account server"
 }
