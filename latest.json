@@ -1,7 +1,7 @@
 {
-  "version": "1.0.38",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.38.bin",
-  "sha256": "9e87d0762efed53a1ee47d645c66625222765534bf9c726c74d9bfbcb778920f",
+  "version": "1.0.39",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.39.bin",
+  "sha256": "c9743bfa800cda9c1fd40fa0d45b8df6126e6308ed7619a6fdf3773e5fdab7d4",
   "now": false,
-  "notes": "More free memory for Wi-Fi and updates; update checks and downloads retry; clearer messages when one fails"
+  "notes": "Link your xBloom account from the screen and get your recipes; 12-hour clock"
 }
