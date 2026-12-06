@@ -1,7 +1,7 @@
 {
-  "version": "1.0.43",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.43.bin",
-  "sha256": "92ae3572c5a489d815a968cdad9f4d33bdeee46381d7b63698c93877a04bf8d3",
+  "version": "1.0.44",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.44.bin",
+  "sha256": "d60e4f82891c0eefd1e13002f3ba2c733921a0805a5736acb48c8a9e43bbddf9",
   "now": false,
-  "notes": "Sturdier connection to the xBloom account server"
+  "notes": "Faster drawing and touch"
 }
