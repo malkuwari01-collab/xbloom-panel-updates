@@ -1,7 +1,7 @@
 {
-  "version": "1.0.52",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.52.bin",
-  "sha256": "020f90c8472f0b3f863457190cad510eded676c4ba0d0dd24a07ee5669b4d23a",
+  "version": "1.0.53",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.53.bin",
+  "sha256": "f6041ef1c37317ab4f0b64b2229c092eba37a5937791a4caccaeaafa35b33328",
   "now": false,
-  "notes": "إصلاح عاجل لعرض الصورة"
+  "notes": "يسجل سبب أي توقف"
 }
