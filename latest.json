@@ -1,7 +1,7 @@
 {
-  "version": "1.0.65",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.65.bin",
-  "sha256": "422fd260938bcb50c8eda7386042615b3a1499ec864e8035f15c553afe5dcb88",
+  "version": "1.0.66",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.66.bin",
+  "sha256": "28eab0b8e5f709e809f0824a4f7ea7d084808980bf635f592b1ccee601c7e06f",
   "now": false,
-  "notes": "اللغة وصفحة الصور أسرع، وزر أضف إيميلك في الوصفات"
+  "notes": "دائرة التحضير تبين كاملة، ورسالة واضحة لما توصل صورتك"
 }
