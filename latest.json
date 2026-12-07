@@ -1,7 +1,7 @@
 {
-  "version": "1.0.51",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.51.bin",
-  "sha256": "541d8172a33b8612e39e518b1b538e0c8c2c8682f38bae6b83fb404464aa5ca1",
+  "version": "1.0.52",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.52.bin",
+  "sha256": "020f90c8472f0b3f863457190cad510eded676c4ba0d0dd24a07ee5669b4d23a",
   "now": false,
-  "notes": "الصورة ما تهتز وقت الحفظ والتحميل، ورسم أسرع"
+  "notes": "إصلاح عاجل لعرض الصورة"
 }
