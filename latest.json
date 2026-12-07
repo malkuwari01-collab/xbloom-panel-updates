@@ -1,7 +1,7 @@
 {
-  "version": "1.0.55",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.55.bin",
-  "sha256": "a172524424dd107933fda7e3bef09dab6cc2e3fd9116829da65848813af7d75d",
+  "version": "1.0.56",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.56.bin",
+  "sha256": "a292f97adbcfd37baf44a55dbee2cfba0dc4b8133f5a8d21d01c24e0a1f5f0d5",
   "now": false,
-  "notes": "اتصال أثبت"
+  "notes": "تجهيز عرض أنعم (مطفي)"
 }
