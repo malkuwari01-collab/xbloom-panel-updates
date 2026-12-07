@@ -1,7 +1,7 @@
 {
-  "version": "1.0.64",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.64.bin",
-  "sha256": "a0d80745c427bb45f7b9e430aec700a7bd166ea566e4f0c37a42a7d98a5026db",
+  "version": "1.0.65",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.65.bin",
+  "sha256": "422fd260938bcb50c8eda7386042615b3a1499ec864e8035f15c553afe5dcb88",
   "now": false,
-  "notes": "باركود واتساب للدعم في صفحة الصور"
+  "notes": "اللغة وصفحة الصور أسرع، وزر أضف إيميلك في الوصفات"
 }
