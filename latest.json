@@ -1,7 +1,7 @@
 {
-  "version": "1.0.61",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.61.bin",
-  "sha256": "8821ff1b5e5c97235f053488006ede280a02f52588dfc4b58073cada3fc1510f",
+  "version": "1.0.62",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.62.bin",
+  "sha256": "e6a9757a6d7f7e2a6facda2251b3bf3d51a7231c9ce9b3a522e3c61e2727bdaa",
   "now": false,
   "notes": "شرح أوضح لإرسال الصور من الجوال"
 }
