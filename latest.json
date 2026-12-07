@@ -1,7 +1,7 @@
 {
-  "version": "1.0.63",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.63.bin",
-  "sha256": "590112944ec0f638cd144527bef86a4746a6be4c37f30fc34210bf3e2f758741",
+  "version": "1.0.64",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.64.bin",
+  "sha256": "a0d80745c427bb45f7b9e430aec700a7bd166ea566e4f0c37a42a7d98a5026db",
   "now": false,
-  "notes": "شرح أوضح لإرسال الصور من الجوال"
+  "notes": "باركود واتساب للدعم في صفحة الصور"
 }
