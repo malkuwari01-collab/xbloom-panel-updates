@@ -1,7 +1,7 @@
 {
-  "version": "1.0.58",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.58.bin",
-  "sha256": "7691163e6106f4841709022442d091c75470598a5b0cfd25cf82494f0530a3a2",
+  "version": "1.0.59",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.59.bin",
+  "sha256": "d6af1081d82c65ed7ac29d42e3547d55a4eeb74844eeeb51f73c596414b7ca92",
   "now": false,
-  "notes": "رسم أسرع، وتجهيز عرض أنعم"
+  "notes": "ما تعيد التشغيل إذا انشغلت بالنت"
 }
