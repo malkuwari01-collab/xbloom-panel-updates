@@ -1,7 +1,7 @@
 {
-  "version": "1.0.66",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.66.bin",
-  "sha256": "28eab0b8e5f709e809f0824a4f7ea7d084808980bf635f592b1ccee601c7e06f",
+  "version": "1.0.67",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.67.bin",
+  "sha256": "3c6de297ca6abc30d9ef89133c146dd000a143482a1d677c33a3273e33e6a601",
   "now": false,
-  "notes": "دائرة التحضير تبين كاملة، ورسالة واضحة لما توصل صورتك"
+  "notes": "خيار جديد: شاشة القفل تعرض الساعة والتاريخ، أو الساعة بس، أو الخلفية بس"
 }
