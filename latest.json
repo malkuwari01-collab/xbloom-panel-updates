@@ -1,7 +1,7 @@
 {
-  "version": "1.0.68",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.68.bin",
-  "sha256": "9fe0b9d0f3dfb35b21c21c1b0bf5948c145796e663f435c488c3688caa528550",
+  "version": "1.0.70",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.70.bin",
+  "sha256": "74c6e68d6e1733def1055613b115885bf5a9d85b6ea9113787a180929278f22f",
   "now": false,
-  "notes": "خيار شاشة القفل + أداة سحب خلفية الشاشة من عند المالك"
+  "notes": "تحسينات أمان وتفعيل الشاشات"
 }
