@@ -1,7 +1,7 @@
 {
-  "version": "1.0.72",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.72.bin",
-  "sha256": "b575ca42d9dc09555ccd77a0273eb85f4d4226d552f7fdad2fa5116ae0c70692",
+  "version": "1.0.74",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.74.bin",
+  "sha256": "26e85d8adfd597e5ba4713e28de6d174304bc1185f6c6c9967b64e3bfd77a3f7",
   "now": false,
-  "notes": "قائمة الشبكات والسطوع أخف"
+  "notes": "السطوع والخلفيات والتحديث أسرع"
 }
