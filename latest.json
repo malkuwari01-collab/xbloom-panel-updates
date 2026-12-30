@@ -1,7 +1,7 @@
 {
-  "version": "1.0.72",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.72.bin",
-  "sha256": "b575ca42d9dc09555ccd77a0273eb85f4d4226d552f7fdad2fa5116ae0c70692",
+  "version": "1.0.75",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.75.bin",
+  "sha256": "ebff5c8784148b3567a4cad2050582952cfe2e540447e85fc65849877b7813a2",
   "now": false,
-  "notes": "قائمة الشبكات والسطوع أخف"
+  "notes": "إصلاح إضافة الصور من الجوال"
 }
