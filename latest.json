@@ -1,7 +1,7 @@
 {
-  "version": "1.0.77",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.77.bin",
-  "sha256": "a17a9ec24b0377f2d4f885dea7cbadb65924cfc2a8ebd11fddfba0bf624c01a1",
+  "version": "1.0.78",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.78.bin",
+  "sha256": "53b6ad940e9ee7871faede7884bac9f03e734febed51b707471c0e273db8856d",
   "now": false,
-  "notes": "حماية أقوى للشاشة، وزر إعدادات المصنع"
+  "notes": "صفحة التحديث صارت ثابتة بدون اهتزاز"
 }
