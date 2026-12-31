@@ -1,7 +1,7 @@
 {
-  "version": "1.0.75",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.75.bin",
-  "sha256": "ebff5c8784148b3567a4cad2050582952cfe2e540447e85fc65849877b7813a2",
+  "version": "1.0.76",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.76.bin",
+  "sha256": "65097f17c7634fbddb86d4ba62b0f502f5a927908370676728a68915304d3c5c",
   "now": false,
-  "notes": "إصلاح إضافة الصور من الجوال"
+  "notes": "زر إعدادات المصنع، وإصلاحات"
 }
