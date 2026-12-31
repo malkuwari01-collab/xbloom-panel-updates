@@ -1,7 +1,7 @@
 {
-  "version": "1.0.78",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.78.bin",
-  "sha256": "53b6ad940e9ee7871faede7884bac9f03e734febed51b707471c0e273db8856d",
+  "version": "1.0.79",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.79.bin",
+  "sha256": "97ed44dc2e8432b173e84fd26cf559a0cfea2c16fbe7b766b3f42373b3628514",
   "now": false,
   "notes": "صفحة التحديث صارت ثابتة بدون اهتزاز"
 }
