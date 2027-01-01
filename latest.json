@@ -1,7 +1,7 @@
 {
-  "version": "1.0.79",
-  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.79.bin",
-  "sha256": "97ed44dc2e8432b173e84fd26cf559a0cfea2c16fbe7b766b3f42373b3628514",
+  "version": "1.0.80",
+  "url": "https://raw.githubusercontent.com/malkuwari01-collab/xbloom-panel-updates/main/firmware/panel-v1.0.80.bin",
+  "sha256": "7c196e158c828500c85ebe09c43ba189d5c775bd0d960591c3dfeddbee04b6af",
   "now": false,
-  "notes": "صفحة التحديث صارت ثابتة بدون اهتزاز"
+  "notes": "تنبيه الماي ما يطلع بعد ما تخلص الوصفة ولا يوقف التحضير"
 }
